@@ -1,4 +1,4 @@
-import { formatStatus } from "../utils/formatStatus";
+import { formatStatus } from "../utils/formatStatus.js";
 
 function CharacterCard({character}){
     return(

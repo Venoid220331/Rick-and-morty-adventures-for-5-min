@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import rickandmortyworld from "./characters";
+import rickandmortyworld from "./characters.js";
 
 beforeEach(() => {
     vi.stubGlobal("fetch", vi.fn());

@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { getPageRange } from "./getPageRange";
+import { getPageRange } from "./getPageRange.js";
 
 describe("getPageRange", () => {
     it("починається з 1", () => {

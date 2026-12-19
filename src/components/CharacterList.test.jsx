@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import rickandmortyworld from "../api/characters";
-import CharacterList from "./CharacterList";
+import CharacterList from "./CharacterList.jsx";
 
 vi.mock("../api/characters", () => ({ default: vi.fn() }));
 

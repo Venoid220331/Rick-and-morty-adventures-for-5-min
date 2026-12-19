@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { buildQuery } from "./buildQuery";
+import { buildQuery } from "./buildQuery.js";
 
 describe("buildQuery", () => {
     it("всі елеименти", () => {

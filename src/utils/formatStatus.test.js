@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { formatStatus } from "./formatStatus";
+import { formatStatus } from "./formatStatus.js";
 
 describe("formatStatus", () => {
     it("живчи на Живчик", () => {

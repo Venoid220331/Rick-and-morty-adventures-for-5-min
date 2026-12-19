@@ -1,4 +1,4 @@
-import { buildQuery } from "../utils/buildQuery";
+import { buildQuery } from "../utils/buildQuery.js";
 const rickApi = "https://rickandmortyapi.com/api"
 
 async function rickandmortyworld(name="", status="", page=1) {

@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import rickandmortyworld from "../api/characters";
-import CharacterCard from "./CharacterCard";
-import SearchBar from "./SearchBar";
-import Pagination from "./Pagination";
+import rickandmortyworld from "../api/characters.js";
+import CharacterCard from "./CharacterCard.jsx";
+import SearchBar from "./SearchBar.jsx";
+import Pagination from "./Pagination.jsx";
 
 function CharacterList() {
     const [characters, setCharacters] = useState([]);
