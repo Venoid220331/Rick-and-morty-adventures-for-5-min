@@ -8,7 +8,7 @@ describe("buildQuery", () => {
         );
     });
 
-    it("пропускає порожні ", () => {
+    it("пропускає порожніj ", () => {
         expect(buildQuery({ name: "", status: "", page: 3 })).toBe("page=3");
     });
 
